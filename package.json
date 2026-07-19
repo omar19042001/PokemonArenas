@@ -1,0 +1,20 @@
+{
+  "name": "pokemonarenas",
+  "version": "0.1.0",
+  "description": "Pokemon Arenas",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "phaser": "^4.2.1"
+  },
+  "devDependencies": {
+    "vite": "^8.1.5"
+  }
+}
